@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World in One Day — 29 November 2026</title>
+<style>
+  /* Editorial spread composition: masthead hero + dense zones, cream paper */
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1024px; height:1024px; }
+  body {
+    font-family:"DejaVu Sans","Liberation Sans",sans-serif;
+    background:#f6efdc; color:#141414;
+    padding:6px 14px 6px 14px;
+  }
+  .serif { font-family:"DejaVu Serif","Liberation Serif",serif; }
+  .rule-red { height:6px; background:#8b1a1a; }
+  .rule-black { height:2px; background:#141414; }
+  .rule-thin { height:1px; background:#141414; }
+
+  /* MASTHEAD */
+  .masthead { text-align:center; padding:3px 0 1px 0; }
+  .masthead h1 { font-family:"DejaVu Serif","Liberation Serif",serif; font-weight:900;
+    font-size:48px; letter-spacing:1px; line-height:1.02; }
+  .subline { font-size:14.5px; font-weight:700; letter-spacing:1.5px; padding:2px 0 3px 0; }
+
+  /* REGION CHIPS */
+  .chips { text-align:center; font-size:12px; font-weight:700; letter-spacing:0.2px;
+    padding:3px 0; white-space:nowrap; }
+  .chips b { color:#8b1a1a; }
+
+  /* UTC TIMELINE */
+  .utc { font-size:11px; padding:3px 0; white-space:nowrap; text-align:center; }
+  .utc .lbl { color:#8b1a1a; font-weight:900; letter-spacing:0.5px; }
+  .utc b { font-weight:900; }
+
+  /* STAT STRIP */
+  .stats { display:flex; background:#1b2a4a; color:#fff; height:52px; margin:3px 0 5px 0; }
+  .stat { flex:1; text-align:center; padding-top:5px; border-right:1px solid #3a4a6e; }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-family:"DejaVu Serif","Liberation Serif",serif; font-weight:900;
+    font-size:26px; line-height:1.05; }
+  .stat .cap { font-size:9.5px; font-weight:700; letter-spacing:1.2px; color:#c8d2e8; }
+
+  /* LEADS */
+  .leads { display:flex; gap:9px; height:250px; }
+  .lead { flex:1; width:326px; position:relative; }
+  .lead .art { width:326px; height:92px; display:block; }
+  .tag { position:absolute; top:4px; right:4px; font-size:9px; font-weight:900;
+    letter-spacing:1px; color:#fff; padding:2px 6px; }
+  .tag.official { background:#1b2a4a; }
+  .tag.claim { background:#8b1a1a; }
+  .tag.reported { background:#3d3d3d; }
+  .lead .kicker { font-size:11.5px; font-weight:900; letter-spacing:1px; padding-top:4px; }
+  .lead h2 { font-family:"DejaVu Serif","Liberation Serif",serif; font-weight:900;
+    font-size:21px; line-height:1.05; padding:1px 0 3px 0; white-space:nowrap; }
+  .lead .body { font-size:12px; line-height:1.28; }
+  .lead .why { font-size:11.5px; line-height:1.28; padding-top:3px; }
+  .lead .why b { color:#8b1a1a; }
+  .lead .statline { font-size:11px; font-weight:900; color:#8b1a1a;
+    letter-spacing:0.3px; padding-top:3px; white-space:nowrap; }
+
+  /* SECTION HEADS */
+  .sechead { font-family:"DejaVu Serif","Liberation Serif",serif; font-weight:900;
+    font-size:14.5px; letter-spacing:0.4px; padding:4px 0 2px 0; }
+  .sechead .red { color:#8b1a1a; }
+
+  /* GRID 4-15 */
+  .grid { display:flex; gap:0 14px; height:174px; }
+  .gcol { flex:1; }
+  .grow { display:flex; height:29px; border-top:1px solid #c9bfa4; }
+  .grow .ic { width:22px; height:22px; background:#1b2a4a; color:#fff; flex:none;
+    text-align:center; font-size:13px; font-weight:900; line-height:22px; margin-top:3px; }
+  .grow .tx { flex:1; padding:1px 6px 0 6px; overflow:hidden; }
+  .grow .hl { font-size:12px; font-weight:900; white-space:nowrap; }
+  .grow .bd { font-size:11px; line-height:1.15; color:#333; white-space:nowrap; }
+  .grow .tg { font-size:9px; font-weight:900; letter-spacing:0.5px; padding-top:3px; flex:none; }
+  .tg.official { color:#1b2a4a; } .tg.claim { color:#8b1a1a; } .tg.reported { color:#555; }
+
+  /* MAP */
+  .mapwrap { border:1.5px solid #141414; background:#d7e6ef; height:78px; position:relative; }
+  .mapwrap svg { display:block; }
+  .mapcap { font-size:11px; text-align:center; padding-top:1px; color:#222; }
+  .mapcap b { color:#8b1a1a; }
+
+  /* ALSO ON */
+  .also { display:flex; gap:0 16px; height:162px; }
+  .acol { flex:1; }
+  .arow { font-size:11px; line-height:13.5px; white-space:nowrap; }
+  .arow b { font-weight:900; }
+
+  /* FOOTER */
+  .datecheck { border-top:2px solid #141414; margin-top:4px; padding-top:3px;
+    font-size:11px; line-height:1.3; }
+  .datecheck .lbl { color:#8b1a1a; font-weight:900; letter-spacing:0.5px; }
+  .sources { font-size:9px; color:#555; text-align:center; padding-top:2px; }
+</style>
+</head>
+<body>
+<div class="rule-red"></div>
+
+<div class="masthead">
+  <h1 data-hero>THE WORLD IN ONE DAY</h1>
+  <div class="subline">SUNDAY 29 NOVEMBER 2026 &nbsp;·&nbsp; 50 STORIES &nbsp;·&nbsp; 9 REGIONS &nbsp;·&nbsp; ONE DAY, ONE PAGE</div>
+</div>
+<div class="rule-black"></div>
+
+<div class="chips">EUROPE <b>13</b> · MIDDLE EAST <b>10</b> · ASIA-PACIFIC <b>10</b> · NORTH AMERICA <b>9</b> · AFRICA <b>3</b> · OCEANIA <b>1</b> · SOUTH AMERICA <b>1</b> · SPORT <b>2</b> · GLOBAL <b>1</b></div>
+<div class="rule-thin"></div>
+
+<div class="utc"><span class="lbl">THE DAY IN UTC</span> <b>01:25</b> Kamchatka M6.7 · <b>11:36</b> 2,000 to Crete · <b>15:42</b> Shenzhou-23 undocks · <b>18:55</b> France win · <b>20:27</b> Eisenkot ends talks · <b>20:40</b> Sánchez concedes</div>
+<div class="rule-thin"></div>
+
+<div class="stats">
+  <div class="stat"><div class="num">50</div><div class="cap">STORIES</div></div>
+  <div class="stat"><div class="num">184</div><div class="cap">SEATS · PP + VOX</div></div>
+  <div class="stat"><div class="num">1,246</div><div class="cap">DRONES DOWNED</div></div>
+  <div class="stat"><div class="num">$13.1bn</div><div class="cap">BLACK FRIDAY</div></div>
+  <div class="stat"><div class="num">6,025</div><div class="cap">EBOLA DEATHS</div></div>
+</div>
+
+<div class="leads">
+  <!-- LEAD 1: MADRID -->
+  <div class="lead">
+    <svg class="art" viewBox="0 0 326 98" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f2e3b8"/><stop offset="1" stop-color="#e6c98a"/>
+        </linearGradient>
+      </defs>
+      <rect width="326" height="98" fill="url(#sky1)"/>
+      <g fill="#1b2a4a">
+        <rect x="18" y="30" width="10" height="52"/><rect x="34" y="26" width="10" height="56"/>
+        <rect x="50" y="30" width="10" height="52"/>
+        <rect x="266" y="30" width="10" height="52"/><rect x="282" y="26" width="10" height="56"/>
+        <rect x="298" y="30" width="10" height="52"/>
+        <rect x="14" y="22" width="298" height="8"/>
+        <polygon points="88,22 238,22 163,4"/>
+      </g>
+      <g>
+        <circle cx="118" cy="52" r="4" fill="#1f6fbf"/><circle cx="130" cy="46" r="4" fill="#1f6fbf"/>
+        <circle cx="143" cy="42" r="4" fill="#1f6fbf"/><circle cx="156" cy="40" r="4" fill="#1f6fbf"/>
+        <circle cx="169" cy="40" r="4" fill="#1f6fbf"/><circle cx="182" cy="42" r="4" fill="#1f6fbf"/>
+        <circle cx="195" cy="46" r="4" fill="#1f6fbf"/><circle cx="207" cy="52" r="4" fill="#1f6fbf"/>
+        <circle cx="120" cy="64" r="4" fill="#4a9e3f"/><circle cx="136" cy="58" r="4" fill="#4a9e3f"/>
+        <circle cx="152" cy="55" r="4" fill="#4a9e3f"/><circle cx="168" cy="54" r="4" fill="#4a9e3f"/>
+        <circle cx="184" cy="55" r="4" fill="#4a9e3f"/><circle cx="200" cy="58" r="4" fill="#4a9e3f"/>
+        <circle cx="144" cy="66" r="4" fill="#c0392b"/><circle cx="163" cy="64" r="4" fill="#c0392b"/>
+        <circle cx="182" cy="66" r="4" fill="#c0392b"/>
+      </g>
+      <g>
+        <rect x="138" y="74" width="50" height="20" fill="#8b1a1a"/>
+        <rect x="138" y="74" width="50" height="5" fill="#a83232"/>
+        <rect x="158" y="70" width="10" height="6" fill="#f6efdc"/>
+        <rect x="150" y="76" width="26" height="3" fill="#f6efdc" opacity="0.85"/>
+      </g>
+      <rect x="0" y="94" width="326" height="4" fill="#1b2a4a"/>
+    </svg>
+    <span class="tag official">OFFICIAL</span>
+    <div class="kicker">1. MADRID</div>
+    <h2>SPAIN SWINGS RIGHT</h2>
+    <div class="body">PP 132, Vox 52 — 184 of 350 seats. Sánchez concedes after eight years; Feijóo to lead the new government.</div>
+    <div class="why"><b>WHY IT MATTERS:</b> Spain's most right-wing government since the Franco era; housing and immigration drove the vote.</div>
+    <div class="statline">PP 132 · VOX 52 · PSOE 116 · MAJORITY 176</div>
+  </div>
+
+  <!-- LEAD 2: STRAIT OF HORMUZ -->
+  <div class="lead">
+    <svg class="art" viewBox="0 0 326 98" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="sea2" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#e8b25a"/><stop offset="0.45" stop-color="#7a9db5"/>
+          <stop offset="1" stop-color="#2e5a78"/>
+        </linearGradient>
+        <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stop-color="#ffdf8a"/><stop offset="1" stop-color="#ffdf8a" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="326" height="98" fill="url(#sea2)"/>
+      <circle cx="250" cy="18" r="26" fill="url(#glow2)"/>
+      <circle cx="250" cy="18" r="12" fill="#ffdf8a"/>
+      <path d="M0 26 L70 18 L120 26 L180 16 L240 24 L326 14 L326 0 L0 0 Z" fill="#c9a35e"/>
+      <path d="M0 26 L70 18 L120 26 L180 16 L240 24 L326 14" fill="none" stroke="#8a6d3b" stroke-width="1.5"/>
+      <g>
+        <rect x="96" y="52" width="140" height="16" fill="#22252b"/>
+        <rect x="96" y="52" width="140" height="4" fill="#3a3f47"/>
+        <rect x="104" y="40" width="26" height="12" fill="#2b2f36"/>
+        <rect x="134" y="44" width="18" height="8" fill="#2b2f36"/>
+        <rect x="196" y="38" width="10" height="14" fill="#2b2f36"/>
+        <rect x="108" y="54" width="16" height="10" fill="#8b1a1a"/>
+        <rect x="128" y="54" width="16" height="10" fill="#c9a35e"/>
+        <rect x="148" y="54" width="16" height="10" fill="#1f6fbf"/>
+        <rect x="168" y="54" width="16" height="10" fill="#4a9e3f"/>
+        <rect x="188" y="54" width="16" height="10" fill="#c0392b"/>
+        <rect x="208" y="54" width="16" height="10" fill="#c9a35e"/>
+        <path d="M92 68 L240 68 L232 76 L100 76 Z" fill="#14161a"/>
+      </g>
+      <g fill="#14161a">
+        <circle cx="58" cy="66" r="7"/><circle cx="58" cy="66" r="11" fill="none" stroke="#14161a" stroke-width="1.4"/>
+        <path d="M58 53 L58 79 M45 66 L71 66 M49 57 L67 75 M67 57 L49 75" stroke="#14161a" stroke-width="1.6"/>
+        <circle cx="288" cy="74" r="6"/><circle cx="288" cy="74" r="10" fill="none" stroke="#14161a" stroke-width="1.3"/>
+        <path d="M288 63 L288 85 M277 74 L299 74 M280 66 L296 82 M296 66 L280 82" stroke="#14161a" stroke-width="1.4"/>
+      </g>
+      <circle cx="58" cy="66" r="15" fill="none" stroke="#ff5a3c" stroke-width="1.6" stroke-dasharray="3 3"/>
+      <circle cx="288" cy="74" r="13" fill="none" stroke="#ff5a3c" stroke-width="1.6" stroke-dasharray="3 3"/>
+      <path d="M20 84 Q60 80 100 84 T180 84 T260 84 T326 84" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.5"/>
+      <path d="M0 90 Q60 86 120 90 T240 90 T326 90" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.35"/>
+    </svg>
+    <span class="tag claim">CLAIM</span>
+    <div class="kicker">2. STRAIT OF HORMUZ</div>
+    <h2>MINES IN THE STRAIT</h2>
+    <div class="body">Iran says two tankers hit mines in the Strait. Pakistan sends troops to Saudi Arabia; Houthis claim Jeddah and gas strikes.</div>
+    <div class="why"><b>WHY IT MATTERS:</b> Gulf escalation on three fronts at once — mines, missiles and foreign troops.</div>
+    <div class="statline">2 TANKERS HIT · TROOPS TO RIYADH</div>
+  </div>
+
+  <!-- LEAD 3: KYIV -->
+  <div class="lead">
+    <svg class="art" viewBox="0 0 326 98" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="night3" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0d1730"/><stop offset="0.7" stop-color="#1b2a4a"/>
+          <stop offset="1" stop-color="#31456e"/>
+        </linearGradient>
+        <radialGradient id="burst3" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stop-color="#ffb347"/><stop offset="0.5" stop-color="#ff7a2f" stop-opacity="0.85"/>
+          <stop offset="1" stop-color="#ff7a2f" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="326" height="98" fill="url(#night3)"/>
+      <g fill="#ffffff">
+        <circle cx="30" cy="12" r="1.4"/><circle cx="70" cy="8" r="1.1"/><circle cx="120" cy="16" r="1.3"/>
+        <circle cx="170" cy="9" r="1.1"/><circle cx="215" cy="14" r="1.4"/><circle cx="290" cy="10" r="1.2"/>
+        <circle cx="310" cy="24" r="1.1"/><circle cx="95" cy="24" r="1"/><circle cx="250" cy="28" r="1"/>
+      </g>
+      <polygon points="60,98 60,66 74,66 74,58 88,58 88,70 96,70 96,98" fill="#0a0f1e"/>
+      <polygon points="110,98 110,60 124,60 124,52 138,52 138,98" fill="#0a0f1e"/>
+      <polygon points="200,98 200,64 214,64 214,56 228,56 228,98" fill="#0a0f1e"/>
+      <polygon points="240,98 240,70 256,70 256,62 270,62 270,98" fill="#0a0f1e"/>
+      <g fill="#ffd76a">
+        <rect x="64" y="72" width="4" height="5"/><rect x="76" y="72" width="4" height="5"/>
+        <rect x="114" y="66" width="4" height="5"/><rect x="126" y="66" width="4" height="5"/>
+        <rect x="204" y="70" width="4" height="5"/><rect x="218" y="70" width="4" height="5"/>
+        <rect x="246" y="76" width="4" height="5"/><rect x="258" y="76" width="4" height="5"/>
+        <rect x="90" y="76" width="3" height="4"/><rect x="132" y="58" width="3" height="4"/>
+      </g>
+      <circle cx="160" cy="26" r="20" fill="url(#burst3)"/>
+      <circle cx="160" cy="26" r="6" fill="#ffb347"/>
+      <g stroke="#ffb347" stroke-width="1.6">
+        <path d="M160 14 L160 6 M160 38 L160 46 M148 26 L140 26 M172 26 L180 26"/>
+        <path d="M151 17 L146 12 M169 17 L174 12 M151 35 L146 40 M169 35 L174 40"/>
+      </g>
+      <circle cx="286" cy="40" r="12" fill="url(#burst3)"/>
+      <circle cx="286" cy="40" r="3.5" fill="#ff7a2f"/>
+      <g fill="#05070d">
+        <path d="M52 34 l14 5 -14 5 -4 12 -4 -12 -14 -5 14 -5 z"/>
+        <path d="M228 22 l11 4 -11 4 -3 10 -3 -10 -11 -4 11 -4 z"/>
+        <path d="M300 58 l9 3 -9 3 -3 8 -3 -8 -9 -3 9 -3 z"/>
+      </g>
+      <path d="M30 98 L150 30" stroke="#ffe9a8" stroke-width="2" opacity="0.35"/>
+      <path d="M310 98 L292 46" stroke="#ffe9a8" stroke-width="1.6" opacity="0.3"/>
+    </svg>
+    <span class="tag claim">CLAIM</span>
+    <div class="kicker">3. KYIV</div>
+    <h2>1,246 DRONES DOWNED</h2>
+    <div class="body">Russia says 1,246 Ukrainian drones downed overnight; strikes kill at least 10. Ukrainian drones hit a Russian chemical plant.</div>
+    <div class="why"><b>WHY IT MATTERS:</b> Drone war at record scale as winter bites and peace talks stall.</div>
+    <div class="statline">1,246 DOWNED · 10+ KILLED · PLANT ABLAZE</div>
+  </div>
+</div>
+
+<div class="sechead">THE DAY IN TWELVE <span class="red">— STORIES 4–15</span></div>
+<div class="grid">
+  <div class="gcol">
+    <div class="grow"><div class="ic">★</div><div class="tx"><div class="hl">4. JERUSALEM — ISRAEL UNITY TALKS COLLAPSE</div><div class="bd">Netanyahu–Eisenkot talks end with no deal on a rotating premiership.</div></div><div class="tg reported">REPORTED</div></div>
+    <div class="grow"><div class="ic">⚖</div><div class="tx"><div class="hl">5. THE HAGUE — DUTERTE'S ICC TRIAL OPENS</div><div class="bd">Ex-president, 81, on trial at the ICC over the drug war.</div></div><div class="tg official">OFFICIAL</div></div>
+    <div class="grow"><div class="ic">✚</div><div class="tx"><div class="hl">6. GAZA — GAZA FORCE GETS GREEN LIGHT</div><div class="bd">Israel cabinet approves a pilot international force to disarm Hamas.</div></div><div class="tg official">OFFICIAL</div></div>
+    <div class="grow"><div class="ic">≋</div><div class="tx"><div class="hl">7. KAMCHATKA — KAMCHATKA M6.7</div><div class="bd">M6.7 quake, 188 km deep; no casualties or tsunami warning.</div></div><div class="tg official">OFFICIAL</div></div>
+    <div class="grow"><div class="ic">✈</div><div class="tx"><div class="hl">8. MYANMAR — MYANMAR STRIKES KILL 49</div><div class="bd">Airstrikes hit a wedding and a school in Rakhine and Kayah.</div></div><div class="tg reported">REPORTED</div></div>
+    <div class="grow"><div class="ic">✹</div><div class="tx"><div class="hl">9. AFGHANISTAN — AFGHAN SCHOOL BLAST KILLS 10</div><div class="bd">Blast near a middle school; at least 10 dead, 100+ hurt.</div></div><div class="tg reported">REPORTED</div></div>
+  </div>
+  <div class="gcol">
+    <div class="grow"><div class="ic">$</div><div class="tx"><div class="hl">10. USA — BLACK FRIDAY: $13.1BN ONLINE</div><div class="bd">Record US online spend, up 11% on last year.</div></div><div class="tg official">OFFICIAL</div></div>
+    <div class="grow"><div class="ic">%</div><div class="tx"><div class="hl">11. WASHINGTON — TRUMP RAISES TARIFFS ON CHINA</div><div class="bd">Tariffs rise on China and major partners after midterm losses.</div></div><div class="tg reported">REPORTED</div></div>
+    <div class="grow"><div class="ic">✚</div><div class="tx"><div class="hl">12. DR CONGO — EBOLA DEATHS PASS 6,000</div><div class="bd">6,025 dead in DR Congo since the worst outbreak began.</div></div><div class="tg official">OFFICIAL</div></div>
+    <div class="grow"><div class="ic">●</div><div class="tx"><div class="hl">13. TWICKENHAM — FRANCE WIN NATIONS TITLE</div><div class="bd">France beat South Africa 40–34 in the inaugural final.</div></div><div class="tg official">OFFICIAL</div></div>
+    <div class="grow"><div class="ic">▲</div><div class="tx"><div class="hl">14. TIANGONG — SHENZHOU-23 HEADS HOME</div><div class="bd">China's craft undocks; three astronauts aboard, one Pakistani.</div></div><div class="tg official">OFFICIAL</div></div>
+    <div class="grow"><div class="ic">✓</div><div class="tx"><div class="hl">15. TAIPEI — DPP GAINS, KMT HOLDS TAIPEI</div><div class="bd">DPP nearly doubles local areas; KMT keeps Taipei.</div></div><div class="tg reported">REPORTED</div></div>
+  </div>
+</div>
+
+<div class="sechead">WHERE IT HAPPENED <span class="red">— 12 PLACES, NUMBERED</span></div>
+<div class="mapwrap">
+  <svg viewBox="0 0 996 78" width="996" height="78">
+    <rect width="996" height="78" fill="#d7e6ef"/>
+    <g fill="#e9d9ae" stroke="#bfae7d" stroke-width="0.8">
+      <polygon points="180,18 230,8 280,6 320,12 330,20 300,28 270,32 240,30 200,26 175,22"/>
+      <polygon points="330,4 350,2 356,8 336,10"/>
+      <polygon points="300,44 330,42 345,52 335,68 315,66 300,54"/>
+      <polygon points="490,8 530,6 545,14 520,20 495,16"/>
+      <polygon points="490,30 540,28 560,36 550,52 520,56 495,46"/>
+      <polygon points="550,6 700,4 850,6 950,10 960,18 900,26 820,28 760,24 700,26 640,22 580,18 550,12"/>
+      <polygon points="830,40 850,44 838,48 826,44"/>
+      <polygon points="850,52 910,50 925,58 880,64 850,60"/>
+      <polygon points="498,13 504,12 505,17 499,18"/>
+    </g>
+    <g font-family="DejaVu Sans,sans-serif" font-size="7.5" fill="#8a7a52">
+      <text x="205" y="20">N. AMERICA</text>
+      <text x="306" y="58">S. AMERICA</text>
+      <text x="700" y="16">ASIA</text>
+      <text x="496" y="52">AFRICA</text>
+      <text x="868" y="60">AUSTRALIA</text>
+    </g>
+    <g font-family="DejaVu Sans,sans-serif" font-size="8" font-weight="bold" text-anchor="middle">
+      <g><circle cx="484" cy="28" r="7.5" fill="#8b1a1a"/><text x="484" y="31" fill="#fff">1</text></g>
+      <g><circle cx="654" cy="32" r="7.5" fill="#8b1a1a"/><text x="654" y="35" fill="#fff">2</text></g>
+      <g><circle cx="578" cy="16" r="7.5" fill="#8b1a1a"/><text x="578" y="19" fill="#fff">3</text></g>
+      <g><circle cx="598" cy="30" r="7.5" fill="#8b1a1a"/><text x="598" y="33" fill="#fff">4</text></g>
+      <g><circle cx="514" cy="12" r="7.5" fill="#8b1a1a"/><text x="514" y="15" fill="#fff">5</text></g>
+      <g><circle cx="584" cy="44" r="7.5" fill="#8b1a1a"/><text x="584" y="47" fill="#fff">6</text></g>
+      <g><circle cx="935" cy="18" r="7.5" fill="#8b1a1a"/><text x="935" y="21" fill="#fff">7</text></g>
+      <g><circle cx="834" cy="33" r="7.5" fill="#8b1a1a"/><text x="834" y="36" fill="#fff">8</text></g>
+      <g><circle cx="540" cy="49" r="7.5" fill="#8b1a1a"/><text x="540" y="52" fill="#fff">9</text></g>
+      <g><circle cx="293" cy="24" r="7.5" fill="#8b1a1a"/><text x="293" y="27" fill="#fff">10</text></g>
+      <g><circle cx="899" cy="68" r="7.5" fill="#8b1a1a"/><text x="899" y="71" fill="#fff">11</text></g>
+      <g><circle cx="335" cy="70" r="7.5" fill="#8b1a1a"/><text x="335" y="73" fill="#fff">12</text></g>
+    </g>
+  </svg>
+</div>
+<div class="mapcap"><b>1</b> Madrid · <b>2</b> Strait of Hormuz · <b>3</b> Kyiv · <b>4</b> Jerusalem · <b>5</b> The Hague · <b>6</b> Gaza · <b>7</b> Kamchatka · <b>8</b> Taipei · <b>9</b> Kinshasa · <b>10</b> New York · <b>11</b> Melbourne · <b>12</b> Falkland Islands</div>
+
+<div class="sechead">AND ALSO <span class="red">— STORIES 16–50</span></div>
+<div class="also">
+  <div class="acol">
+    <div class="arow"><b>16.</b> MSF: strike kills two aid workers — Gaza</div>
+    <div class="arow"><b>17.</b> LA quake: 90+ aftershocks — Los Angeles</div>
+    <div class="arow"><b>18.</b> OPEC+ ends meeting, no 2027 targets — Vienna</div>
+    <div class="arow"><b>19.</b> Victoria election: Coalition win — Melbourne</div>
+    <div class="arow"><b>20.</b> Bundestag votes 2027 budget — Berlin</div>
+    <div class="arow"><b>21.</b> Argentina bid on Falklands oil rejected — Falklands</div>
+    <div class="arow"><b>22.</b> Iraq: seven French get life for IS ties — Baghdad</div>
+    <div class="arow"><b>23.</b> Jordan court upholds death sentences — Amman</div>
+    <div class="arow"><b>24.</b> About 2,000 migrants reach Crete by boat — Crete</div>
+    <div class="arow"><b>25.</b> Philippines challenges Chinese ship — Ilocos Norte</div>
+    <div class="arow"><b>26.</b> Switzerland eases arms-export rules — Bern</div>
+    <div class="arow"><b>27.</b> Albania protest turns violent — Tirana</div>
+  </div>
+  <div class="acol">
+    <div class="arow"><b>28.</b> Thousands rally in Georgia for EU — Tbilisi</div>
+    <div class="arow"><b>29.</b> Kenya cult leader convicted — Nairobi</div>
+    <div class="arow"><b>30.</b> Hackers breach US Air Force Cloud One — Washington</div>
+    <div class="arow"><b>31.</b> UK's biggest-spending dept cyberattacked — London</div>
+    <div class="arow"><b>32.</b> United Fidelity Bank seized — USA</div>
+    <div class="arow"><b>33.</b> Supreme Court to weigh weapons bans — Washington</div>
+    <div class="arow"><b>34.</b> WaPo: Iran used Starlink; SpaceX denies — Tehran</div>
+    <div class="arow"><b>35.</b> North Korea–Russia trade meeting — Pyongyang</div>
+    <div class="arow"><b>36.</b> Zelensky: Ukraine ready to pause fighting — Kyiv</div>
+    <div class="arow"><b>37.</b> Leaked files: 87 elite-unit deaths — Moscow</div>
+    <div class="arow"><b>38.</b> Russian naval group turns back — Mediterranean</div>
+    <div class="arow"><b>39.</b> Kremlin: Europe hindering peace — Moscow</div>
+  </div>
+  <div class="acol">
+    <div class="arow"><b>40.</b> Coalition bombs Yemen's Ras Isa port — Ras Isa</div>
+    <div class="arow"><b>41.</b> France condemns Iran attacks on Kuwait — Paris</div>
+    <div class="arow"><b>42.</b> UN rapporteur Albanese barred — Mexico</div>
+    <div class="arow"><b>43.</b> Kremlin broadens classified-info list — Moscow</div>
+    <div class="arow"><b>44.</b> Macy's parade do-over: 100 balloons — New York</div>
+    <div class="arow"><b>45.</b> Musetti leads Italy to fourth Davis Cup — Italy</div>
+    <div class="arow"><b>46.</b> Measles deaths fall to historic low — WHO</div>
+    <div class="arow"><b>47.</b> Nevis turns to Bitcoin tycoon — Nevis</div>
+    <div class="arow"><b>48.</b> ICC came up short vetting candidates — The Hague</div>
+    <div class="arow"><b>49.</b> Bangladesh garment workers return — Dhaka</div>
+    <div class="arow"><b>50.</b> Blaze at Hong Kong warehouse — Hong Kong</div>
+    <div class="arow">&nbsp;</div>
+  </div>
+</div>
+
+<div class="datecheck"><span class="lbl">DATE CHECK</span> &nbsp; Every story above was first reported on Sunday 29 November 2026. Older news is excluded: LA M5.0 quake itself (28 Nov), Kim visit announced (30 Nov), Alaska M7.4 (30 Nov), Sánchez resigns as PSOE leader (30 Nov), Duterte plea (30 Nov), US sea-drone strike (30 Nov).</div>
+<div class="sources">Sources: Reuters · AP · BBC · The Guardian · El País · Washington Post · Adobe Analytics · ITLOS · EMSC. &nbsp; OFFICIAL = announced by the authority · REPORTED = two or more outlets · CLAIM = one side's claim.</div>
+</body>
+</html>
